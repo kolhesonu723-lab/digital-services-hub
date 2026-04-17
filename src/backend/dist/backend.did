@@ -1,0 +1,33 @@
+type Timestamp = int;
+type ServiceInterest = 
+ variant {
+   digitalMarketing;
+   graphicDesign;
+   logoMaking;
+   other;
+   personalCounseling;
+   webDesign;
+ };
+type ContactSubmission = 
+ record {
+   email: text;
+   id: nat;
+   message: text;
+   name: text;
+   phone: opt text;
+   serviceInterest: ServiceInterest;
+   submittedAt: Timestamp;
+ };
+type ContactFormInput = 
+ record {
+   email: text;
+   message: text;
+   name: text;
+   phone: opt text;
+   serviceInterest: ServiceInterest;
+ };
+service : {
+  getContactSubmission: (id: nat) -> (opt ContactSubmission);
+  listContactSubmissions: () -> (vec ContactSubmission);
+  submitContactForm: (input: ContactFormInput) -> (ContactSubmission);
+}

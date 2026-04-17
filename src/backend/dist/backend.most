@@ -1,0 +1,32 @@
+// Version: 1.0.0
+type ContactSubmission__93684224 =
+  {
+    email : Text;
+    id : Nat;
+    message : Text;
+    name : Text;
+    phone : ?Text;
+    serviceInterest : ServiceInterest__35501641;
+    submittedAt : Timestamp__306786231
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type ServiceInterest__35501641 =
+  {
+    #digitalMarketing;
+    #graphicDesign;
+    #logoMaking;
+    #other;
+    #personalCounseling;
+    #webDesign
+  };
+type Timestamp__301639476 = Int;
+type Timestamp__306786231 = Timestamp__301639476;
+actor {
+  stable submissions :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ContactSubmission__93684224]];
+      var elementIndex : Nat__490723111
+    }
+};

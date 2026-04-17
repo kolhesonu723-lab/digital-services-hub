@@ -1,0 +1,21 @@
+{
+  "overview": "A professional digital services agency website showcasing digital marketing, web design, personal counseling, graphic design, and logo making services — with a contact form so clients can reach you directly by email.",
+  "features": [
+    "Services showcase with 5 service cards",
+    "Contact form with email delivery to owner",
+    "Hero section with call-to-action",
+    "Smooth scroll navigation",
+    "Mobile-responsive layout",
+    "Form validation and success confirmation"
+  ],
+  "category": "showcase",
+  "tags": [
+    "digital-services",
+    "agency",
+    "portfolio",
+    "contact-form",
+    "marketing",
+    "web-design"
+  ],
+  "last_updated": "2026-04-17T12:15:12.115Z"
+}
